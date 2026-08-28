@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panel Admin · Forum Neurociencia</title>
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginScreen" class="login-wrap">
+  <form id="loginForm" class="login-card">
+    <h1>Panel Admin</h1>
+    <p class="sub">52 RAQCA · 13° CoArQC</p>
+    <label>Usuario</label>
+    <input type="text" id="loginUser" autocomplete="username" required>
+    <label>Contraseña</label>
+    <input type="password" id="loginPass" autocomplete="current-password" required>
+    <button type="submit">Ingresar</button>
+    <div class="error" id="loginError"></div>
+  </form>
+</div>
+
+<!-- PANEL -->
+<div id="panel" class="panel hidden">
+  <aside class="sidebar">
+    <div class="brand">Panel Admin</div>
+    <nav>
+      <button class="navlink active" data-view="congreso">Congreso</button>
+      <button class="navlink" data-view="programa">Programa</button>
+      <button class="navlink" data-view="disertantes">Disertantes / Fotos</button>
+      <button class="navlink" data-view="avalan">Avalan</button>
+      <button class="navlink" data-view="sponsors">Sponsors</button>
+      <button class="navlink" data-view="contactos">Contacto</button>
+      <button class="navlink" data-view="preguntas">Preguntas al orador</button>
+    </nav>
+    <button class="logout" id="logoutBtn">Cerrar sesión</button>
+    <a class="viewapp" href="/" target="_blank">Ver la app &rarr;</a>
+  </aside>
+
+  <main class="main" id="main">
+    <!-- las vistas se inyectan acá por JS -->
+  </main>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="admin.js"></script>
+</body>
+</html>

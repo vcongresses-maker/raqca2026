@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Preguntas del orador</title>
+<style>
+  :root{ --navy:#153A5B; --teal:#1E8DA0; --ink:#1B2530; --ink-soft:#5B6673; --line:#E7E2D8; --cream:#FBF9F5; }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--cream); color:var(--ink); padding:20px 16px 60px;
+  }
+  .wrap{max-width:480px; margin:0 auto;}
+  .top{ background:linear-gradient(135deg,#0E2A44,#153A5B); color:#fff; border-radius:18px; padding:20px; margin-bottom:18px; }
+  .top .lock{ font-size:12px; opacity:.8; margin-bottom:6px; }
+  .top h1{ font-size:17px; margin:0 0 4px; }
+  .top .hora{ font-size:13px; opacity:.85; }
+  .card{ background:#fff; border:1px solid var(--line); border-radius:14px; padding:14px 16px; margin-bottom:10px; }
+  .card .txt{ font-size:14.5px; line-height:1.4; }
+  .card .meta{ font-size:11.5px; color:var(--ink-soft); margin-top:8px; display:flex; justify-content:space-between; align-items:center; }
+  .badge{ display:inline-block; font-size:10px; font-weight:700; text-transform:uppercase; padding:2px 8px; border-radius:6px; background:#E7F1F4; color:var(--teal); }
+  .badge.leida{ background:#eee; color:#888; }
+  button.mark{ border:none; background:none; color:var(--teal); font-size:12px; font-weight:700; cursor:pointer; }
+  .empty{ text-align:center; color:var(--ink-soft); font-size:13.5px; padding:40px 20px; }
+  .refresh{
+    display:block; width:100%; margin-top:16px; padding:13px; border:none; border-radius:12px;
+    background:var(--teal); color:#fff; font-weight:700; font-size:13.5px; cursor:pointer;
+  }
+  .error{ text-align:center; padding:60px 20px; color:#c0392b; }
+</style>
+</head>
+<body>
+<div class="wrap" id="wrap">
+  <div class="top"><div class="lock">&#128274; Vista privada del orador / coordinador</div><h1>Cargando...</h1></div>
+</div>
+
+<script>
+const API_BASE = "";
+const params = new URLSearchParams(location.search);
+const actividadId = params.get('actividad');
+const codigo = params.get('codigo');
+
+async function load(){
+  const wrap = document.getElementById('wrap');
+  if(!actividadId || !codigo){
+    wrap.innerHTML = `<div class="error">Falta el link completo (actividad y código). Pedile el link correcto a la organización.</div>`;
+    return;
+  }
+  try{
+    const res = await fetch(`${API_BASE}/api/preguntas/${actividadId}?codigo=${encodeURIComponent(codigo)}`);
+    if(!res.ok){
+      wrap.innerHTML = `<div class="error">Código incorrecto o vencido.<br>Pedile a la organización un link nuevo.</div>`;
+      return;
+    }
+    const data = await res.json();
+    render(data);
+  }catch(ex){
+    wrap.innerHTML = `<div class="error">No se pudo conectar. Revisá tu conexión a internet e intentá de nuevo.</div>`;
+  }
+}
+
+function render(data){
+  const wrap = document.getElementById('wrap');
+  let html = `
+    <div class="top">
+      <div class="lock">&#128274; Vista privada del orador / coordinador</div>
+      <h1>${data.actividad.titulo}</h1>
+      <div class="hora">${data.actividad.hora} hs</div>
+    </div>
+  `;
+  if(!data.preguntas.length){
+    html += `<div class="empty">Todavía no llegaron preguntas para esta actividad.</div>`;
+  } else {
+    data.preguntas.forEach(p=>{
+      const hora = new Date(p.fecha).toLocaleTimeString('es-AR', {hour:'2-digit', minute:'2-digit'});
+      html += `
+        <div class="card">
+          <div class="txt">${escapeHtml(p.texto)}</div>
+          <div class="meta">
+            <span class="badge ${p.leida?'leida':''}">${p.leida?'Leída':'Nueva'} · ${hora}</span>
+            <button class="mark" onclick="marcar('${p.id}', ${!p.leida})">${p.leida?'Marcar como nueva':'Marcar leída'}</button>
+          </div>
+        </div>
+      `;
+    });
+  }
+  html += `<button class="refresh" onclick="load()">&#8635; Actualizar preguntas</button>`;
+  wrap.innerHTML = html;
+}
+
+async function marcar(id, leida){
+  try{
+    await fetch(`${API_BASE}/api/preguntas/${id}?codigo=${encodeURIComponent(codigo)}`, {
+      method:'PATCH', headers:{'Content-Type':'application/json'}, body: JSON.stringify({leida})
+    });
+    load();
+  }catch(ex){}
+}
+
+function escapeHtml(s){
+  return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+
+load();
+setInterval(load, 20000); // se auto-actualiza cada 20s mientras la tengan abierta
+</script>
+</body>
+</html>

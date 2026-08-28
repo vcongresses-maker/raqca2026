@@ -1,0 +1,624 @@
+{
+  "congreso": {
+    "titulo": "52 RAQCA · 13° CoArQC",
+    "fechas": "29, 30 y 31 de octubre 2026",
+    "sede": "Hotel Uthgra Sasso, Mar del Plata",
+    "direccion": "Av. de los Trabajadores 3545, Mar del Plata, Argentina",
+    "web": "",
+    "contacto": "raqca@aaqc.org.ar",
+    "logo": "/uploads/logo-congreso.jpg",
+    "colorPrimario": "#1B3A5C",
+    "colorSecundario": "#6FA8D8",
+    "mapaEmbed": "",
+    "comoLlegarTexto": "Llegada al hotel desde Ruta 2 por Constitución, siguiendo toda la ruta costera (bahía de Punta Mogotes)."
+  },
+  "dias": [
+    {
+      "id": "dia1",
+      "label": "Día 1",
+      "fecha": "Jue. 29",
+      "fechaCompleta": "Jueves 29 de octubre de 2026"
+    },
+    {
+      "id": "dia2",
+      "label": "Día 2",
+      "fecha": "Vie. 30",
+      "fechaCompleta": "Viernes 30 de octubre de 2026"
+    },
+    {
+      "id": "dia3",
+      "label": "Día 3",
+      "fecha": "Sáb. 31",
+      "fechaCompleta": "Sábado 31 de octubre de 2026"
+    }
+  ],
+  "programa": [
+    {
+      "dia": "dia1",
+      "bloque": "Acreditación y Apertura",
+      "hora": "13:00",
+      "tipo": "other",
+      "titulo": "Acreditación",
+      "disertantes": [],
+      "extra": "",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-001",
+      "codigoModerador": "MM3UZU"
+    },
+    {
+      "dia": "dia1",
+      "bloque": "Acreditación y Apertura",
+      "hora": "15:00",
+      "tipo": "other",
+      "titulo": "Check in en hotel",
+      "disertantes": [],
+      "extra": "Desde las 15hs en adelante",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-002",
+      "codigoModerador": "8PKKX2"
+    },
+    {
+      "dia": "dia1",
+      "bloque": "Acreditación y Apertura",
+      "hora": "15:30",
+      "tipo": "other",
+      "titulo": "Ceremonia de Apertura",
+      "disertantes": [],
+      "extra": "",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-003",
+      "codigoModerador": "M8LVAA"
+    },
+    {
+      "dia": "dia1",
+      "bloque": "Conferencias",
+      "hora": "15:40",
+      "tipo": "magistral",
+      "titulo": "Innovación Verde: beneficios y aplicaciones de envases sustentables en la industria cosmética",
+      "disertantes": [
+        "María Luisa Pérez González"
+      ],
+      "extra": "",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-004",
+      "codigoModerador": "U67AQX"
+    },
+    {
+      "dia": "dia1",
+      "bloque": "Conferencias",
+      "hora": "16:20",
+      "tipo": "comercial",
+      "titulo": "Textura y brillo de alta performance – De la Glass Skin a la ciencia del sensorial",
+      "disertantes": [
+        "Caroline Freitas"
+      ],
+      "extra": "Auspicia: LUBRIZOL",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-005",
+      "codigoModerador": "ERNV39"
+    },
+    {
+      "dia": "dia1",
+      "bloque": "Conferencias",
+      "hora": "16:40",
+      "tipo": "cientifico",
+      "titulo": "Evaluación de microesferas poliméricas y sus contrapartes naturales en productos cosméticos",
+      "disertantes": [
+        "Gabriela Mastelaro"
+      ],
+      "extra": "",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-006",
+      "codigoModerador": "ADSWAN"
+    },
+    {
+      "dia": "dia1",
+      "bloque": "Expo Comercial",
+      "hora": "17:05",
+      "tipo": "other",
+      "titulo": "Inauguración de Exposición Comercial",
+      "disertantes": [],
+      "extra": "",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-007",
+      "codigoModerador": "6R3G43"
+    },
+    {
+      "dia": "dia1",
+      "bloque": "Expo Comercial",
+      "hora": "17:15",
+      "tipo": "break",
+      "titulo": "Coffee Break",
+      "disertantes": [],
+      "extra": "Auspicia: ROBERTET",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-008",
+      "codigoModerador": "KEA8KJ"
+    },
+    {
+      "dia": "dia1",
+      "bloque": "Conferencias",
+      "hora": "17:50",
+      "tipo": "comercial",
+      "titulo": "Impactos estratégicos al escoger los nuevos ensayos para medición del FPS: ISO 23675:2024 e ISO 23698:2024",
+      "disertantes": [
+        "Adriano Pinheiro"
+      ],
+      "extra": "Auspicia: KOSMOSCIENCE",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-009",
+      "codigoModerador": "TLKR4P"
+    },
+    {
+      "dia": "dia1",
+      "bloque": "Conferencias",
+      "hora": "18:10",
+      "tipo": "cientifico",
+      "titulo": "Disponibilidad de ingredientes prebióticos, probióticos y postbióticos de origen nacional para uso en cosméticos en Argentina",
+      "disertantes": [
+        "Patricia Díaz"
+      ],
+      "extra": "",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-010",
+      "codigoModerador": "XZ4J63"
+    },
+    {
+      "dia": "dia1",
+      "bloque": "Conferencias",
+      "hora": "18:35",
+      "tipo": "comercial",
+      "titulo": "Upcycling: innovación y sostenibilidad en bioactivos y aguas vivas",
+      "disertantes": [
+        "Amanda Pimentel"
+      ],
+      "extra": "Auspicia: GATEFOSSE",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-011",
+      "codigoModerador": "QF2627"
+    },
+    {
+      "dia": "dia1",
+      "bloque": "Conferencias",
+      "hora": "18:55",
+      "tipo": "magistral",
+      "titulo": "Conceptos esenciales en cosmética decorativa para formular productos conectando con los consumidores: desde lo cultural a lo estético",
+      "disertantes": [
+        "Graciela Lonchuk"
+      ],
+      "extra": "",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-012",
+      "codigoModerador": "ZQ9NHR"
+    },
+    {
+      "dia": "dia1",
+      "bloque": "Conferencias",
+      "hora": "19:35",
+      "tipo": "comercial",
+      "titulo": "Sofisticación y eficacia: Impulsa el lujo en tus productos con Golden C® NG y Matrigold® NG",
+      "disertantes": [
+        "Virginia Fernández"
+      ],
+      "extra": "Auspicia: EVONIK CARE SOLUTIONS",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-013",
+      "codigoModerador": "JNM3AA"
+    },
+    {
+      "dia": "dia1",
+      "bloque": "Social",
+      "hora": "21:30",
+      "tipo": "break",
+      "titulo": "Cocktail de Bienvenida",
+      "disertantes": [],
+      "extra": "Auspician: LINNEO y AAQC",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-014",
+      "codigoModerador": "L8T7VU"
+    },
+    {
+      "dia": "dia2",
+      "bloque": "Mañana",
+      "hora": "09:00",
+      "tipo": "comercial",
+      "titulo": "Innovaciones cosméticas: Nuevas tecnologías para el futuro del cuidado personal",
+      "disertantes": [
+        "Julia Batista"
+      ],
+      "extra": "Auspicia: DSM-FIRMENICH",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-015",
+      "codigoModerador": "KF5ZU4"
+    },
+    {
+      "dia": "dia2",
+      "bloque": "Mañana",
+      "hora": "09:20",
+      "tipo": "cientifico",
+      "titulo": "Estudio de las condiciones de proceso y formulación en emulsiones estabilizadas mediante distintos sistemas emulsificantes",
+      "disertantes": [
+        "Luciano Niosi"
+      ],
+      "extra": "",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-016",
+      "codigoModerador": "XPLDHU"
+    },
+    {
+      "dia": "dia2",
+      "bloque": "Mañana",
+      "hora": "09:45",
+      "tipo": "magistral",
+      "titulo": "El upcycling y su relación con el cero waste: El futuro compromiso de la cosmética",
+      "disertantes": [
+        "Claudia Groisman"
+      ],
+      "extra": "",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-017",
+      "codigoModerador": "ZWU9DV"
+    },
+    {
+      "dia": "dia2",
+      "bloque": "Mañana",
+      "hora": "10:25",
+      "tipo": "comercial",
+      "titulo": "Más allá de la emulsificación: el papel estratégico de los emulsionantes en la sensación de la piel, la conexión sensorial y la eficacia en la liberación de activos",
+      "disertantes": [
+        "Luis Eduardo Correa Sierra"
+      ],
+      "extra": "Auspicia: CRODA",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-018",
+      "codigoModerador": "76BH4Z"
+    },
+    {
+      "dia": "dia2",
+      "bloque": "Mañana",
+      "hora": "10:45",
+      "tipo": "break",
+      "titulo": "Coffee Break",
+      "disertantes": [],
+      "extra": "Auspicia: FABRIQUIMICA",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-019",
+      "codigoModerador": "PZTDKV"
+    },
+    {
+      "dia": "dia2",
+      "bloque": "Mañana",
+      "hora": "10:45",
+      "tipo": "other",
+      "titulo": "Visita a Exposición Comercial",
+      "disertantes": [],
+      "extra": "",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-020",
+      "codigoModerador": "V4PSBW"
+    },
+    {
+      "dia": "dia2",
+      "bloque": "Mañana",
+      "hora": "12:00",
+      "tipo": "cientifico",
+      "titulo": "Cosmética simplificada: implementación de materiales basados en silicona que potencian la liberación de Niacinamida en emulsiones agua en aceite, permitiendo desarrollar fórmulas más eficientes",
+      "disertantes": [
+        "Angélica Ruiz"
+      ],
+      "extra": "",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-021",
+      "codigoModerador": "CPWNJK"
+    },
+    {
+      "dia": "dia2",
+      "bloque": "Mañana",
+      "hora": "12:25",
+      "tipo": "comercial",
+      "titulo": "De nuestra tierra a nuestra piel - Melprot DEO - Celclear",
+      "disertantes": [
+        "Lorena Dujmovic"
+      ],
+      "extra": "Auspicia: QUETZAL",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-022",
+      "codigoModerador": "J4GWT3"
+    },
+    {
+      "dia": "dia2",
+      "bloque": "Mediodía",
+      "hora": "12:45",
+      "tipo": "break",
+      "titulo": "Almuerzo",
+      "disertantes": [],
+      "extra": "Auspicia: QUETZAL",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-023",
+      "codigoModerador": "M7ST3K"
+    },
+    {
+      "dia": "dia2",
+      "bloque": "Tarde",
+      "hora": "14:30",
+      "tipo": "other",
+      "titulo": "Exposición Comercial",
+      "disertantes": [],
+      "extra": "",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-024",
+      "codigoModerador": "VUXFNL"
+    },
+    {
+      "dia": "dia2",
+      "bloque": "Tarde",
+      "hora": "15:30",
+      "tipo": "other",
+      "titulo": "Novedades Revista Cosmética",
+      "disertantes": [],
+      "extra": "",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-025",
+      "codigoModerador": "5L9UD4"
+    },
+    {
+      "dia": "dia2",
+      "bloque": "Tarde",
+      "hora": "15:40",
+      "tipo": "comercial",
+      "titulo": "Ácido Hialurónico catiónico: El poder del Ácido Hialurónico para los cabellos",
+      "disertantes": [
+        "Tais Oliveira"
+      ],
+      "extra": "Auspicia: ANASTACIO",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-026",
+      "codigoModerador": "DWFA4P"
+    },
+    {
+      "dia": "dia2",
+      "bloque": "Tarde",
+      "hora": "16:00",
+      "tipo": "magistral",
+      "titulo": "Las divertidas aventuras de un químico cosmético en el país de las maravillas",
+      "disertantes": [
+        "Federico Svarc"
+      ],
+      "extra": "",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-027",
+      "codigoModerador": "7CNT6P"
+    },
+    {
+      "dia": "dia2",
+      "bloque": "Tarde",
+      "hora": "16:30",
+      "tipo": "comercial",
+      "titulo": "Wellness Concept with Plantasens",
+      "disertantes": [
+        "Marcelo González Quiroga"
+      ],
+      "extra": "Auspicia: CLARIANT INT.",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-028",
+      "codigoModerador": "6RRNT2"
+    },
+    {
+      "dia": "dia2",
+      "bloque": "Tarde",
+      "hora": "16:50",
+      "tipo": "break",
+      "titulo": "Coffee Break",
+      "disertantes": [],
+      "extra": "Auspicia: WORK ANT",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-029",
+      "codigoModerador": "LWTCVY"
+    },
+    {
+      "dia": "dia2",
+      "bloque": "Tarde",
+      "hora": "16:50",
+      "tipo": "other",
+      "titulo": "Cierre Exposición Comercial",
+      "disertantes": [],
+      "extra": "",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-030",
+      "codigoModerador": "64JUCJ"
+    },
+    {
+      "dia": "dia2",
+      "bloque": "Tarde",
+      "hora": "17:50",
+      "tipo": "magistral",
+      "titulo": "Avances Regulatorios",
+      "disertantes": [
+        "Sandra Sara"
+      ],
+      "extra": "",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-031",
+      "codigoModerador": "U2E2Z3"
+    },
+    {
+      "dia": "dia2",
+      "bloque": "Tarde",
+      "hora": "18:50",
+      "tipo": "comercial",
+      "titulo": "Suba la temperatura, reduzca el daño: soluciones de Dow para la protección térmica capilar",
+      "disertantes": [
+        "Angélica Ruiz"
+      ],
+      "extra": "Auspicia: DOW CHEMICAL",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-032",
+      "codigoModerador": "E62R9J"
+    },
+    {
+      "dia": "dia2",
+      "bloque": "Tarde",
+      "hora": "19:10",
+      "tipo": "other",
+      "titulo": "Entrega del premio al mejor trabajo científico",
+      "disertantes": [],
+      "extra": "",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-033",
+      "codigoModerador": "NK68DW"
+    },
+    {
+      "dia": "dia2",
+      "bloque": "Social",
+      "hora": "21:45",
+      "tipo": "break",
+      "titulo": "Cena de Clausura",
+      "disertantes": [],
+      "extra": "Auspicia: DALTOSUR",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-034",
+      "codigoModerador": "WSMP8W"
+    },
+    {
+      "dia": "dia3",
+      "bloque": "Actividad social",
+      "hora": "11:00",
+      "tipo": "other",
+      "titulo": "Check Out del hotel",
+      "disertantes": [],
+      "extra": "",
+      "sala": "Hotel Uthgra Sasso",
+      "id": "act-035",
+      "codigoModerador": "A2QQS4"
+    },
+    {
+      "dia": "dia3",
+      "bloque": "Actividad social",
+      "hora": "11:45",
+      "tipo": "other",
+      "titulo": "Visita guiada en bodega BordeRío con degustación",
+      "disertantes": [],
+      "extra": "A 22 km del hotel: museo, historia de los viñedos en Entre Ríos, recorrido por el sector productivo y la cava subterránea.",
+      "sala": "Bodega BordeRío — Ruta Provincial N° 11 km. 134, E3153 Victoria, Entre Ríos",
+      "id": "act-036",
+      "codigoModerador": "XRUZHN"
+    },
+    {
+      "dia": "dia3",
+      "bloque": "Actividad social",
+      "hora": "13:00",
+      "tipo": "break",
+      "titulo": "Almuerzo en Bodega BordeRío",
+      "disertantes": [],
+      "extra": "",
+      "sala": "Bodega BordeRío",
+      "id": "act-037",
+      "codigoModerador": "HTXP74"
+    }
+  ],
+  "fotos": [],
+  "organizan": [
+    {
+      "nombre": "AAQC — Asociación Argentina de Químicos Cosméticos"
+    }
+  ],
+  "avalan": [
+    {
+      "id": "aval-1",
+      "nombre": "AAQC — Asociación Argentina de Químicos Cosméticos",
+      "logo": "/uploads/aaqc.jpg"
+    }
+  ],
+  "sponsors": [
+    {
+      "id": "spon-1",
+      "nombre": "LUBRIZOL",
+      "logo": ""
+    },
+    {
+      "id": "spon-2",
+      "nombre": "ROBERTET",
+      "logo": ""
+    },
+    {
+      "id": "spon-3",
+      "nombre": "KOSMOSCIENCE",
+      "logo": ""
+    },
+    {
+      "id": "spon-4",
+      "nombre": "GATEFOSSE",
+      "logo": ""
+    },
+    {
+      "id": "spon-5",
+      "nombre": "EVONIK CARE SOLUTIONS",
+      "logo": ""
+    },
+    {
+      "id": "spon-6",
+      "nombre": "LINNEO",
+      "logo": ""
+    },
+    {
+      "id": "spon-7",
+      "nombre": "DSM-FIRMENICH",
+      "logo": ""
+    },
+    {
+      "id": "spon-8",
+      "nombre": "CRODA",
+      "logo": ""
+    },
+    {
+      "id": "spon-9",
+      "nombre": "FABRIQUIMICA",
+      "logo": ""
+    },
+    {
+      "id": "spon-10",
+      "nombre": "QUETZAL",
+      "logo": ""
+    },
+    {
+      "id": "spon-11",
+      "nombre": "ANASTACIO",
+      "logo": ""
+    },
+    {
+      "id": "spon-12",
+      "nombre": "CLARIANT INT.",
+      "logo": ""
+    },
+    {
+      "id": "spon-13",
+      "nombre": "WORK ANT",
+      "logo": ""
+    },
+    {
+      "id": "spon-14",
+      "nombre": "DOW CHEMICAL",
+      "logo": ""
+    },
+    {
+      "id": "spon-15",
+      "nombre": "DALTOSUR",
+      "logo": ""
+    }
+  ],
+  "contactos": [
+    {
+      "id": "cont-1",
+      "tipo": "email",
+      "label": "Consultas RAQCA",
+      "valor": "raqca@aaqc.org.ar"
+    },
+    {
+      "id": "cont-2",
+      "tipo": "email",
+      "label": "Consultas sobre stands",
+      "valor": "adrian.s@vcongresses.com"
+    }
+  ],
+  "preguntas": []
+}
